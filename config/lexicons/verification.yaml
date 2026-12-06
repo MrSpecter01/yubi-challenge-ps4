@@ -1,0 +1,109 @@
+en:
+  terms:
+    - text: "confirm your date of birth"
+      weight: 1.0
+    - text: "verify your identity"
+      weight: 1.0
+    - text: "confirm your address"
+      weight: 0.9
+    - text: "verify your date of birth"
+      weight: 1.0
+    - text: "state your date of birth"
+      weight: 1.0
+    - text: "confirm your birth date"
+      weight: 1.0
+  confirmations:
+    - "my date of birth is"
+    - "my birth date is"
+    - "yes that is me"
+    - "yes it is me"
+    - "yes speaking"
+  denials:
+    - "wrong number"
+    - "not me"
+    - "wrong person"
+    - "you have the wrong number"
+    - "i am not"
+  third_party:
+    - "not available"
+    - "not at home"
+    - "on his behalf"
+    - "on her behalf"
+    - "his wife"
+    - "her husband"
+    - "his brother"
+    - "his father"
+    - "family member"
+    - "colleague"
+  negations:
+    - "wrong number"
+    - "not me"
+  counter: []
+
+hi-en:
+  terms:
+    - text: "date of birth confirm"
+      weight: 1.0
+    - text: "date of birth verify"
+      weight: 1.0
+    - text: "verification ke liye"
+      weight: 1.0
+    - text: "apna naam verify"
+      weight: 0.9
+    - text: "date of birth batayein"
+      weight: 1.0
+  confirmations:
+    - "meri date of birth"
+    - "mera date of birth"
+    - "haan mera"
+    - "haan meri"
+    - "ji haan"
+    - "haan main"
+  denials:
+    - "galat number"
+    - "wrong number"
+    - "main nahi hoon"
+    - "galat vyakti"
+  third_party:
+    - "ghar par nahi"
+    - "baahar gaye hain"
+    - "unke bhai"
+    - "unki patni"
+    - "main unka"
+    - "unke behalf"
+  negations:
+    - "galat number"
+    - "main nahi hoon"
+  counter: []
+
+hi:
+  terms:
+    - text: "अपनी जन्मतिथि बताएं"
+      weight: 1.0
+    - text: "सत्यापन के लिए"
+      weight: 1.0
+    - text: "पहचान सत्यापित"
+      weight: 1.0
+    - text: "अपनी जन्मतिथि सत्यापित करें"
+      weight: 1.0
+    - text: "अपनी जन्म तिथि बता"
+      weight: 1.0
+  confirmations:
+    - "मेरी जन्मतिथि"
+    - "मेरी जन्म तिथि"
+    - "जी हाँ"
+    - "हाँ मैं"
+  denials:
+    - "गलत नंबर"
+    - "मैं नहीं हूँ"
+    - "गलत व्यक्ति"
+  third_party:
+    - "घर पर नहीं हैं"
+    - "बाहर गए हैं"
+    - "मैं उनका"
+    - "मैं उनकी"
+    - "परिवार से"
+  negations:
+    - "गलत नंबर"
+    - "मैं नहीं हूँ"
+  counter: []

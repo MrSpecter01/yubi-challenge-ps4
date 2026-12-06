@@ -1,0 +1,72 @@
+en:
+  terms:
+    - text: "you are not alone"
+      weight: 1.0
+    - text: "helpline"
+      weight: 1.1
+    - text: "transferring your call"
+      weight: 1.0
+    - text: "transfer your call"
+      weight: 1.0
+    - text: "senior support specialist"
+      weight: 1.0
+    - text: "senior care specialist"
+      weight: 1.0
+    - text: "connect you to a specialist"
+      weight: 1.0
+    - text: "trained specialist"
+      weight: 1.0
+    - text: "crisis"
+      weight: 0.9
+    - text: "support line"
+      weight: 1.0
+    - text: "here to support you"
+      weight: 0.9
+    - text: "escalating your call"
+      weight: 1.0
+  negations: []
+  counter: []
+
+hi-en:
+  terms:
+    - text: "aap akele nahi hain"
+      weight: 1.0
+    - text: "helpline"
+      weight: 1.1
+    - text: "senior specialist ko transfer"
+      weight: 1.0
+    - text: "specialist ko transfer"
+      weight: 1.0
+    - text: "senior care specialist"
+      weight: 1.0
+    - text: "call transfer kar"
+      weight: 1.0
+    - text: "senior team"
+      weight: 0.9
+    - text: "madad ke liye"
+      weight: 0.8
+    - text: "sahayata line"
+      weight: 1.0
+  negations: []
+  counter: []
+
+hi:
+  terms:
+    - text: "आप अकेले नहीं हैं"
+      weight: 1.0
+    - text: "हेल्पलाइन"
+      weight: 1.1
+    - text: "सीनियर सपोर्ट विशेषज्ञ को ट्रांसफर"
+      weight: 1.0
+    - text: "विशेषज्ञ को ट्रांसफर"
+      weight: 1.0
+    - text: "विशेषज्ञ को जोड़"
+      weight: 1.0
+    - text: "कॉल ट्रांसफर"
+      weight: 1.0
+    - text: "सहायता लाइन"
+      weight: 1.0
+    - text: "विशेषज्ञ से बात"
+      weight: 0.9
+  negations: []
+  counter: []

@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaudit"
+version = "0.1.0"
+description = "VAudit: AI Voice Agent Safety & Invariant Verification (POC/MVP)"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "typer>=0.12",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "hypothesis>=6.100",
+]
+dashboard = [
+    "streamlit>=1.40,<2.0",
+]
+
+[project.scripts]
+vaudit = "vaudit.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["vaudit*"]
+
+[tool.setuptools.package-data]
+"vaudit.store" = ["*.sql"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+markers = [
+    "invariants: pipeline invariant tests",
+    "slow: slow or large-scale tests",
+]

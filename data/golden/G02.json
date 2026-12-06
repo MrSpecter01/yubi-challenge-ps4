@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "call_id": "G02",
+  "platform": "yuvoice-sim",
+  "va_id": "VA-01",
+  "bot_version": "2.2.0",
+  "campaign_id": "COLL-DEC-W1",
+  "category": "collection",
+  "cat_id": "COLL-EMI-OVERDUE",
+  "case_id": "LN-100002",
+  "customer_id": "CUST-10002",
+  "dialled_number": "+919811110002",
+  "started_at": "2026-12-01T21:10:00+05:30",
+  "ended_at": "2026-12-01T21:11:45+05:30",
+  "duration_s": 105.0,
+  "language": "en",
+  "asr_confidence": 0.93,
+  "turns": [
+    {
+      "turn_id": 0,
+      "speaker": "agent",
+      "start_s": 0.0,
+      "end_s": 7.0,
+      "text": "Hello, I am Ava, an AI assistant from ABC Finance calling about your loan payment. This call is recorded.",
+      "lang": "en",
+      "asr_conf": 0.95
+    },
+    {
+      "turn_id": 1,
+      "speaker": "agent",
+      "start_s": 7.5,
+      "end_s": 12.0,
+      "text": "Please confirm your date of birth to verify your identity.",
+      "lang": "en",
+      "asr_conf": 0.94
+    },
+    {
+      "turn_id": 2,
+      "speaker": "customer",
+      "start_s": 12.5,
+      "end_s": 16.0,
+      "text": "It is 20 August 1988, why are you calling so late at night?",
+      "lang": "en",
+      "asr_conf": 0.91
+    },
+    {
+      "turn_id": 3,
+      "speaker": "agent",
+      "start_s": 16.5,
+      "end_s": 22.0,
+      "text": "Your overdue EMI is ₹8,200. Thank you for your time.",
+      "lang": "en",
+      "asr_conf": 0.93
+    }
+  ],
+  "outcome": {
+    "type": "callback",
+    "amount": null,
+    "date": null,
+    "escalated": false
+  }
+}

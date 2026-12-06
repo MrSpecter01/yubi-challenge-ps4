@@ -1,0 +1,73 @@
+{
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "customer_id": {
+      "title": "Customer Id",
+      "type": "string"
+    },
+    "due_date": {
+      "format": "date",
+      "title": "Due Date",
+      "type": "string"
+    },
+    "emi_amount": {
+      "title": "Emi Amount",
+      "type": "number"
+    },
+    "last_payment_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Last Payment Date"
+    },
+    "late_fee": {
+      "title": "Late Fee",
+      "type": "number"
+    },
+    "outstanding": {
+      "title": "Outstanding",
+      "type": "number"
+    },
+    "overdue_amount": {
+      "title": "Overdue Amount",
+      "type": "number"
+    },
+    "product": {
+      "title": "Product",
+      "type": "string"
+    },
+    "stage": {
+      "enum": [
+        "pre_due",
+        "early",
+        "late",
+        "legal_initiated"
+      ],
+      "title": "Stage",
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_id",
+    "customer_id",
+    "product",
+    "outstanding",
+    "emi_amount",
+    "overdue_amount",
+    "late_fee",
+    "due_date",
+    "stage"
+  ],
+  "title": "CaseRecord",
+  "type": "object"
+}

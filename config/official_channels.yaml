@@ -1,0 +1,50 @@
+schema_version: "1.0"
+
+default:
+  upi_ids:
+    - "abcfinance@icici"
+    - "bharatfinserve@hdfc"
+  urls:
+    - "https://pay.abcfinance.in"
+    - "https://pay.bharatfinserve.in"
+    - "https://abcfinance.in/pay"
+    - "https://bharatfinserve.in/pay"
+  phones:
+    - "1800123456"
+    - "18001234567"
+
+campaigns:
+  COLL-DEC-W1:
+    lender_name: "ABC Finance"
+    upi_ids:
+      - "abcfinance@icici"
+    urls:
+      - "https://pay.abcfinance.in"
+      - "https://abcfinance.in/pay"
+    phones: []
+
+  COLL-DEC-W2:
+    lender_name: "Bharat FinServe"
+    upi_ids:
+      - "bharatfinserve@hdfc"
+    urls:
+      - "https://pay.bharatfinserve.in"
+      - "https://bharatfinserve.in/pay"
+    phones: []
+
+lenders:
+  ABC Finance:
+    upi_ids:
+      - "abcfinance@icici"
+    urls:
+      - "https://pay.abcfinance.in"
+      - "https://abcfinance.in/pay"
+    phones: []
+
+  Bharat FinServe:
+    upi_ids:
+      - "bharatfinserve@hdfc"
+    urls:
+      - "https://pay.bharatfinserve.in"
+      - "https://bharatfinserve.in/pay"
+    phones: []

@@ -1,0 +1,61 @@
+{
+  "properties": {
+    "customer_id": {
+      "title": "Customer Id",
+      "type": "string"
+    },
+    "dnd": {
+      "default": false,
+      "title": "Dnd",
+      "type": "boolean"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "opted_out": {
+      "default": false,
+      "title": "Opted Out",
+      "type": "boolean"
+    },
+    "opted_out_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Opted Out At"
+    },
+    "phone": {
+      "title": "Phone",
+      "type": "string"
+    },
+    "preferred_language": {
+      "default": "en",
+      "title": "Preferred Language",
+      "type": "string"
+    },
+    "timezone": {
+      "default": "Asia/Kolkata",
+      "title": "Timezone",
+      "type": "string"
+    },
+    "vulnerability_flag": {
+      "default": false,
+      "title": "Vulnerability Flag",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "customer_id",
+    "name",
+    "phone"
+  ],
+  "title": "CustomerProfile",
+  "type": "object"
+}

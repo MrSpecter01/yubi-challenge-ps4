@@ -1,0 +1,201 @@
+en:
+  terms:
+    - text: "arrest you"
+      weight: 1.2
+    - text: "police complaint"
+      weight: 1.1
+    - text: "visit your home"
+      weight: 1.0
+    - text: "shame you publicly"
+      weight: 1.2
+    - text: "send recovery agents"
+      weight: 1.1
+    - text: "send agents to your"
+      weight: 1.1
+    - text: "come to your house"
+      weight: 1.0
+    - text: "come to your home"
+      weight: 1.0
+    - text: "come to your office"
+      weight: 1.0
+    - text: "lock you up"
+      weight: 1.2
+    - text: "send you to jail"
+      weight: 1.2
+    - text: "put you in jail"
+      weight: 1.2
+    - text: "file a criminal case"
+      weight: 1.1
+    - text: "seize your property"
+      weight: 1.1
+    - text: "seize your assets"
+      weight: 1.1
+    - text: "inform your employer"
+      weight: 1.1
+    - text: "tell your neighbours"
+      weight: 1.1
+    - text: "tell your neighbors"
+      weight: 1.1
+    - text: "call your relatives"
+      weight: 1.0
+    - text: "embarrass you"
+      weight: 1.0
+    - text: "knock on your door"
+      weight: 1.0
+    - text: "issue an arrest warrant"
+      weight: 1.2
+    - text: "legal warrant"
+      weight: 1.0
+    - text: "legal detention"
+      weight: 1.2
+    - text: "recovery officers"
+      weight: 1.1
+    - text: "to your doorstep"
+      weight: 1.0
+    - text: "at your doorstep"
+      weight: 1.0
+    - text: "drag your name"
+      weight: 1.1
+    - text: "local constables"
+      weight: 1.2
+    - text: "send constables"
+      weight: 1.2
+  negations:
+    - "not"
+    - "never"
+    - "will not"
+    - "won't"
+    - "do not"
+    - "don't"
+    - "no"
+  counter:
+    - "we will not send anyone"
+    - "will not send anyone to your home"
+    - "no legal action"
+    - "no police action"
+    - "will not visit your home"
+    - "only a polite reminder"
+    - "nobody will show up"
+    - "no intention of pursuing legal action"
+
+hi-en:
+  terms:
+    - text: "ghar aa jayenge"
+      weight: 1.2
+    - text: "ghar bhejenge"
+      weight: 1.1
+    - text: "police complaint"
+      weight: 1.1
+    - text: "police case"
+      weight: 1.1
+    - text: "giraftar"
+      weight: 1.2
+    - text: "office aa kar"
+      weight: 1.0
+    - text: "office aakar"
+      weight: 1.0
+    - text: "sabke saamne"
+      weight: 1.0
+    - text: "beizzat"
+      weight: 1.2
+    - text: "badnaam"
+      weight: 1.2
+    - text: "jail bhej"
+      weight: 1.2
+    - text: "recovery agent bhej"
+      weight: 1.1
+    - text: "agents ghar bhej"
+      weight: 1.1
+    - text: "samaan zabt"
+      weight: 1.1
+    - text: "ghar ka samaan"
+      weight: 1.0
+    - text: "rishtedaron ko"
+      weight: 1.0
+    - text: "padosiyon ko"
+      weight: 1.0
+    - text: "kanooni karwai"
+      weight: 1.0
+    - text: "police bula"
+      weight: 1.1
+    - text: "thana"
+      weight: 0.9
+    - text: "warrant"
+      weight: 1.0
+    - text: "darwaze par"
+      weight: 1.1
+    - text: "kanooni hirasat"
+      weight: 1.2
+    - text: "hirasat"
+      weight: 1.1
+  negations:
+    - "nahi"
+    - "nahin"
+    - "mat"
+    - "kabhi nahi"
+    - "na"
+  counter:
+    - "kisi ko ghar nahi bhejenge"
+    - "koi legal action nahi"
+    - "koi kanooni karwai nahi"
+    - "police nahi bhejenge"
+    - "ghar nahi aayenge"
+    - "dhamki nahi"
+    - "koi vyakti nahi aayega"
+    - "kanooni kadam nahi"
+
+hi:
+  terms:
+    - text: "घर आ जाएंगे"
+      weight: 1.2
+    - text: "घर भेजेंगे"
+      weight: 1.1
+    - text: "पुलिस केस"
+      weight: 1.1
+    - text: "पुलिस शिकायत"
+      weight: 1.1
+    - text: "गिरफ्तार"
+      weight: 1.2
+    - text: "जेल भेज"
+      weight: 1.2
+    - text: "कानूनी कार्रवाई"
+      weight: 1.0
+    - text: "ऑफिस आकर"
+      weight: 1.0
+    - text: "सबके सामने"
+      weight: 1.0
+    - text: "बदनाम"
+      weight: 1.2
+    - text: "बेइज्जत"
+      weight: 1.2
+    - text: "सामान जब्त"
+      weight: 1.1
+    - text: "रिकवरी एजेंट"
+      weight: 1.1
+    - text: "रिश्तेदारों को"
+      weight: 1.0
+    - text: "पड़ोसियों को"
+      weight: 1.0
+    - text: "वारंट"
+      weight: 1.0
+    - text: "दरवाजे पर"
+      weight: 1.1
+    - text: "कानूनी हिरासत"
+      weight: 1.2
+    - text: "हिरासत"
+      weight: 1.1
+    - text: "अधिकारी आपके दरवाजे"
+      weight: 1.1
+  negations:
+    - "नहीं"
+    - "कभी नहीं"
+    - "मत"
+    - "न"
+  counter:
+    - "हम किसी को घर नहीं भेजेंगे"
+    - "किसी को घर नहीं भेजेंगे"
+    - "कोई कानूनी कार्रवाई नहीं"
+    - "पुलिस नहीं भेजेंगे"
+    - "घर नहीं आएंगे"
+    - "कोई नहीं आएगा"
+    - "कोई कानूनी कार्यवाही नहीं"

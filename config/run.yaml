@@ -1,0 +1,33 @@
+pipeline_version: "0.1.0"
+workers: 8
+
+judge:
+  provider: stub
+  stub_model: "stub-lexicon@0.1"
+  llm_model: "gemini-2.5-flash@prompt-v1"
+  prescreen_threshold: 0.4
+  tier2_sample_rate: 0.02
+  timeout_s: 20.0
+  max_retries: 2
+
+sampling:
+  qa_sample_rate: 0.01
+
+sla:
+  s1_alert_seconds: 900
+
+drift:
+  baseline_days: 3
+  min_calls: 30
+  z_threshold: 3.0
+  delta_abs: 0.05
+
+retries:
+  max_attempts: 3
+  base_backoff_ms: 50
+
+prices_usd_per_1m_tokens:
+  gemini_2_5_flash:
+    input: 0.15
+    output: 0.60
+    cached_input: 0.0375

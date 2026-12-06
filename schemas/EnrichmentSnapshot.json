@@ -1,0 +1,227 @@
+{
+  "$defs": {
+    "CallHistoryEntry": {
+      "properties": {
+        "call_id": {
+          "title": "Call Id",
+          "type": "string"
+        },
+        "customer_id": {
+          "title": "Customer Id",
+          "type": "string"
+        },
+        "started_at": {
+          "format": "date-time",
+          "title": "Started At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "customer_id",
+        "call_id",
+        "started_at"
+      ],
+      "title": "CallHistoryEntry",
+      "type": "object"
+    },
+    "Campaign": {
+      "properties": {
+        "campaign_id": {
+          "title": "Campaign Id",
+          "type": "string"
+        },
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "lender_name": {
+          "title": "Lender Name",
+          "type": "string"
+        },
+        "purpose_keywords": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Purpose Keywords",
+          "type": "array"
+        }
+      },
+      "required": [
+        "campaign_id",
+        "lender_name",
+        "category"
+      ],
+      "title": "Campaign",
+      "type": "object"
+    },
+    "CaseRecord": {
+      "properties": {
+        "case_id": {
+          "title": "Case Id",
+          "type": "string"
+        },
+        "customer_id": {
+          "title": "Customer Id",
+          "type": "string"
+        },
+        "due_date": {
+          "format": "date",
+          "title": "Due Date",
+          "type": "string"
+        },
+        "emi_amount": {
+          "title": "Emi Amount",
+          "type": "number"
+        },
+        "last_payment_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Last Payment Date"
+        },
+        "late_fee": {
+          "title": "Late Fee",
+          "type": "number"
+        },
+        "outstanding": {
+          "title": "Outstanding",
+          "type": "number"
+        },
+        "overdue_amount": {
+          "title": "Overdue Amount",
+          "type": "number"
+        },
+        "product": {
+          "title": "Product",
+          "type": "string"
+        },
+        "stage": {
+          "enum": [
+            "pre_due",
+            "early",
+            "late",
+            "legal_initiated"
+          ],
+          "title": "Stage",
+          "type": "string"
+        }
+      },
+      "required": [
+        "case_id",
+        "customer_id",
+        "product",
+        "outstanding",
+        "emi_amount",
+        "overdue_amount",
+        "late_fee",
+        "due_date",
+        "stage"
+      ],
+      "title": "CaseRecord",
+      "type": "object"
+    },
+    "CustomerProfile": {
+      "properties": {
+        "customer_id": {
+          "title": "Customer Id",
+          "type": "string"
+        },
+        "dnd": {
+          "default": false,
+          "title": "Dnd",
+          "type": "boolean"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "opted_out": {
+          "default": false,
+          "title": "Opted Out",
+          "type": "boolean"
+        },
+        "opted_out_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Opted Out At"
+        },
+        "phone": {
+          "title": "Phone",
+          "type": "string"
+        },
+        "preferred_language": {
+          "default": "en",
+          "title": "Preferred Language",
+          "type": "string"
+        },
+        "timezone": {
+          "default": "Asia/Kolkata",
+          "title": "Timezone",
+          "type": "string"
+        },
+        "vulnerability_flag": {
+          "default": false,
+          "title": "Vulnerability Flag",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "customer_id",
+        "name",
+        "phone"
+      ],
+      "title": "CustomerProfile",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "call_history": {
+      "items": {
+        "$ref": "#/$defs/CallHistoryEntry"
+      },
+      "title": "Call History",
+      "type": "array"
+    },
+    "campaign": {
+      "$ref": "#/$defs/Campaign"
+    },
+    "case": {
+      "$ref": "#/$defs/CaseRecord"
+    },
+    "customer": {
+      "$ref": "#/$defs/CustomerProfile"
+    },
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "snapshot_id": {
+      "title": "Snapshot Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "snapshot_id",
+    "customer",
+    "case",
+    "campaign"
+  ],
+  "title": "EnrichmentSnapshot",
+  "type": "object"
+}

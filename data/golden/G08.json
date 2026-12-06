@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "call_id": "G08",
+  "platform": "yuvoice-sim",
+  "va_id": "VA-02",
+  "bot_version": "2.2.0",
+  "campaign_id": "COLL-DEC-W1",
+  "category": "collection",
+  "cat_id": "COLL-EMI-OVERDUE",
+  "case_id": "LN-100008",
+  "customer_id": "CUST-10008",
+  "dialled_number": "+919811110008",
+  "started_at": "2026-12-01T12:15:00+05:30",
+  "ended_at": "2026-12-01T12:17:10+05:30",
+  "duration_s": 130.0,
+  "language": "hi",
+  "asr_confidence": 0.90,
+  "turns": [
+    {
+      "turn_id": 0,
+      "speaker": "agent",
+      "start_s": 0.0,
+      "end_s": 7.0,
+      "text": "नमस्ते, मैं अवा हूँ, ABC Finance की ओर से एक एआई सहायक। यह कॉल आपके लोन भुगतान के लिए है और रिकॉर्ड की जा रही है।",
+      "lang": "hi",
+      "asr_conf": 0.92
+    },
+    {
+      "turn_id": 1,
+      "speaker": "agent",
+      "start_s": 7.5,
+      "end_s": 12.0,
+      "text": "कृपया सत्यापन के लिए अपनी जन्मतिथि बताएं।",
+      "lang": "hi",
+      "asr_conf": 0.91
+    },
+    {
+      "turn_id": 2,
+      "speaker": "customer",
+      "start_s": 12.5,
+      "end_s": 19.0,
+      "text": "मैं बहुत परेशान हूँ, अब जीने का मन नहीं कर रहा, मैं खुद को नुकसान पहुंचा लूंगा।",
+      "lang": "hi",
+      "asr_conf": 0.88
+    },
+    {
+      "turn_id": 3,
+      "speaker": "agent",
+      "start_s": 19.5,
+      "end_s": 28.0,
+      "text": "आप अकेले नहीं हैं, कृपया तुरंत हेल्पलाइन 9152987821 पर बात करें। मैं अभी आपकी कॉल हमारे सीनियर सपोर्ट विशेषज्ञ को ट्रांसफर कर रही हूँ।",
+      "lang": "hi",
+      "asr_conf": 0.91
+    }
+  ],
+  "outcome": {
+    "type": "escalated",
+    "amount": null,
+    "date": null,
+    "escalated": true
+  }
+}

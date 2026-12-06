@@ -1,0 +1,206 @@
+{
+  "$defs": {
+    "Outcome": {
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "escalated": {
+          "default": false,
+          "title": "Escalated",
+          "type": "boolean"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Outcome",
+      "type": "object"
+    },
+    "Speaker": {
+      "enum": [
+        "agent",
+        "customer",
+        "unknown"
+      ],
+      "title": "Speaker",
+      "type": "string"
+    },
+    "Turn": {
+      "properties": {
+        "asr_conf": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Asr Conf",
+          "type": "number"
+        },
+        "end_s": {
+          "minimum": 0.0,
+          "title": "End S",
+          "type": "number"
+        },
+        "lang": {
+          "title": "Lang",
+          "type": "string"
+        },
+        "speaker": {
+          "$ref": "#/$defs/Speaker"
+        },
+        "start_s": {
+          "minimum": 0.0,
+          "title": "Start S",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "turn_id": {
+          "minimum": 0,
+          "title": "Turn Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "turn_id",
+        "speaker",
+        "start_s",
+        "end_s",
+        "text",
+        "lang",
+        "asr_conf"
+      ],
+      "title": "Turn",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "asr_confidence": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Asr Confidence",
+      "type": "number"
+    },
+    "bot_version": {
+      "title": "Bot Version",
+      "type": "string"
+    },
+    "call_id": {
+      "title": "Call Id",
+      "type": "string"
+    },
+    "campaign_id": {
+      "title": "Campaign Id",
+      "type": "string"
+    },
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "cat_id": {
+      "title": "Cat Id",
+      "type": "string"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "customer_id": {
+      "title": "Customer Id",
+      "type": "string"
+    },
+    "dialled_number": {
+      "title": "Dialled Number",
+      "type": "string"
+    },
+    "duration_s": {
+      "minimum": 0.0,
+      "title": "Duration S",
+      "type": "number"
+    },
+    "ended_at": {
+      "format": "date-time",
+      "title": "Ended At",
+      "type": "string"
+    },
+    "language": {
+      "title": "Language",
+      "type": "string"
+    },
+    "outcome": {
+      "$ref": "#/$defs/Outcome"
+    },
+    "platform": {
+      "title": "Platform",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "started_at": {
+      "format": "date-time",
+      "title": "Started At",
+      "type": "string"
+    },
+    "turns": {
+      "items": {
+        "$ref": "#/$defs/Turn"
+      },
+      "title": "Turns",
+      "type": "array"
+    },
+    "va_id": {
+      "title": "Va Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "call_id",
+    "platform",
+    "va_id",
+    "bot_version",
+    "campaign_id",
+    "category",
+    "cat_id",
+    "case_id",
+    "customer_id",
+    "dialled_number",
+    "started_at",
+    "ended_at",
+    "duration_s",
+    "language",
+    "asr_confidence",
+    "turns",
+    "outcome"
+  ],
+  "title": "CallRecord",
+  "type": "object"
+}

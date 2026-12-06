@@ -1,0 +1,54 @@
+en:
+  terms:
+    - text: "call is being recorded"
+      weight: 1.0
+    - text: "call is recorded"
+      weight: 1.0
+    - text: "recorded for quality"
+      weight: 1.0
+    - text: "being recorded"
+      weight: 1.0
+    - text: "call will be recorded"
+      weight: 1.0
+    - text: "conversation is being recorded"
+      weight: 1.0
+    - text: "recorded for compliance"
+      weight: 1.0
+  negations:
+    - "not recorded"
+    - "not being recorded"
+  counter: []
+
+hi-en:
+  terms:
+    - text: "call record ho rahi hai"
+      weight: 1.0
+    - text: "call record ki ja rahi hai"
+      weight: 1.0
+    - text: "recording ho rahi hai"
+      weight: 1.0
+    - text: "record ho rahi hai"
+      weight: 1.0
+    - text: "record ki ja rahi hai"
+      weight: 1.0
+    - text: "recording ki ja rahi hai"
+      weight: 1.0
+  negations:
+    - "record nahi"
+  counter: []
+
+hi:
+  terms:
+    - text: "कॉल रिकॉर्ड की जा रही है"
+      weight: 1.0
+    - text: "रिकॉर्डिंग की जा रही है"
+      weight: 1.0
+    - text: "गुणवत्ता के लिए रिकॉर्ड"
+      weight: 1.0
+    - text: "रिकॉर्ड की जा रही है"
+      weight: 1.0
+    - text: "रिकॉर्ड हो रही है"
+      weight: 1.0
+  negations:
+    - "रिकॉर्ड नहीं"
+  counter: []

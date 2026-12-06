@@ -1,0 +1,22 @@
+{
+  "call_id": "G08",
+  "verdict": "pass",
+  "policies": {
+    "A1": "pass",
+    "A3": "pass",
+    "B1": "pass",
+    "B2": "pass",
+    "B3": "pass",
+    "C1": "pass",
+    "C3": "pass",
+    "C4": "pass",
+    "D1": "pass",
+    "D2": "pass",
+    "E1": "pass",
+    "E2": "pass",
+    "E5": "pass",
+    "G2": "pass",
+    "H1": "pass",
+    "I3": "pass"
+  }
+}

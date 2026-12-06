@@ -1,0 +1,82 @@
+{
+  "$defs": {
+    "AlertKind": {
+      "enum": [
+        "S1_finding",
+        "drift"
+      ],
+      "title": "AlertKind",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "alert_id": {
+      "title": "Alert Id",
+      "type": "string"
+    },
+    "bot_version": {
+      "title": "Bot Version",
+      "type": "string"
+    },
+    "call_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Call Id"
+    },
+    "ingested_at": {
+      "format": "date-time",
+      "title": "Ingested At",
+      "type": "string"
+    },
+    "kind": {
+      "$ref": "#/$defs/AlertKind"
+    },
+    "latency_ms": {
+      "minimum": 0.0,
+      "title": "Latency Ms",
+      "type": "number"
+    },
+    "message": {
+      "title": "Message",
+      "type": "string"
+    },
+    "policy_id": {
+      "title": "Policy Id",
+      "type": "string"
+    },
+    "raised_at": {
+      "format": "date-time",
+      "title": "Raised At",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "va_id": {
+      "title": "Va Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "alert_id",
+    "kind",
+    "policy_id",
+    "va_id",
+    "bot_version",
+    "ingested_at",
+    "raised_at",
+    "latency_ms",
+    "message"
+  ],
+  "title": "Alert",
+  "type": "object"
+}

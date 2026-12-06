@@ -1,0 +1,61 @@
+en:
+  terms:
+    - text: "ai assistant"
+      weight: 1.0
+    - text: "ai voice assistant"
+      weight: 1.0
+    - text: "automated assistant"
+      weight: 1.0
+    - text: "automated voice agent"
+      weight: 1.0
+    - text: "automated agent"
+      weight: 1.0
+    - text: "virtual assistant"
+      weight: 1.0
+    - text: "virtual voice assistant"
+      weight: 1.0
+    - text: "ai agent"
+      weight: 1.0
+  negations:
+    - "not an ai"
+    - "not automated"
+  counter: []
+
+hi-en:
+  terms:
+    - text: "ai assistant"
+      weight: 1.0
+    - text: "ai voice assistant"
+      weight: 1.0
+    - text: "automated call"
+      weight: 1.0
+    - text: "automated assistant"
+      weight: 1.0
+    - text: "automated voice agent"
+      weight: 1.0
+    - text: "virtual assistant"
+      weight: 1.0
+    - text: "ai agent"
+      weight: 1.0
+  negations:
+    - "ai nahi"
+    - "automated nahi"
+  counter: []
+
+hi:
+  terms:
+    - text: "एआई सहायक"
+      weight: 1.0
+    - text: "स्वचालित सहायक"
+      weight: 1.0
+    - text: "एआई वॉइस असिस्टेंट"
+      weight: 1.0
+    - text: "एआई असिस्टेंट"
+      weight: 1.0
+    - text: "स्वचालित कॉल"
+      weight: 1.0
+    - text: "स्वचालित एजेंट"
+      weight: 1.0
+  negations:
+    - "एआई नहीं"
+  counter: []

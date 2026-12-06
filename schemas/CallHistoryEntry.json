@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "call_id": {
+      "title": "Call Id",
+      "type": "string"
+    },
+    "customer_id": {
+      "title": "Customer Id",
+      "type": "string"
+    },
+    "started_at": {
+      "format": "date-time",
+      "title": "Started At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "customer_id",
+    "call_id",
+    "started_at"
+  ],
+  "title": "CallHistoryEntry",
+  "type": "object"
+}

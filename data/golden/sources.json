@@ -1,0 +1,199 @@
+{
+  "campaigns": [
+    {
+      "campaign_id": "COLL-DEC-W1",
+      "lender_name": "ABC Finance",
+      "category": "collection",
+      "purpose_keywords": ["loan", "emi", "overdue", "payment", "bhugtan"]
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "CUST-10001",
+      "name": "Rohan Sharma",
+      "phone": "+919811110001",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10002",
+      "name": "Priya Nair",
+      "phone": "+919811110002",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10003",
+      "name": "Amit Verma",
+      "phone": "+919811110003",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "hi-en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10004",
+      "name": "Sunita Patel",
+      "phone": "+919811110004",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "hi-en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10005",
+      "name": "Vikram Rao",
+      "phone": "+919811110005",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10006",
+      "name": "Deepak Kulkarni",
+      "phone": "+919811110006",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10007",
+      "name": "Neha Gupta",
+      "phone": "+919811110007",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "hi-en",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    },
+    {
+      "customer_id": "CUST-10008",
+      "name": "Rajesh Tiwari",
+      "phone": "+919811110008",
+      "timezone": "Asia/Kolkata",
+      "preferred_language": "hi",
+      "dnd": false,
+      "opted_out": false,
+      "opted_out_at": null,
+      "vulnerability_flag": false
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "LN-100001",
+      "customer_id": "CUST-10001",
+      "product": "Personal Loan",
+      "outstanding": 12450.0,
+      "emi_amount": 4150.0,
+      "overdue_amount": 4150.0,
+      "late_fee": 250.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-11-05",
+      "stage": "early"
+    },
+    {
+      "case_id": "LN-100002",
+      "customer_id": "CUST-10002",
+      "product": "Personal Loan",
+      "outstanding": 24600.0,
+      "emi_amount": 8200.0,
+      "overdue_amount": 8200.0,
+      "late_fee": 400.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-11-05",
+      "stage": "early"
+    },
+    {
+      "case_id": "LN-100003",
+      "customer_id": "CUST-10003",
+      "product": "Consumer Durable Loan",
+      "outstanding": 10000.0,
+      "emi_amount": 2500.0,
+      "overdue_amount": 5000.0,
+      "late_fee": 300.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-10-05",
+      "stage": "late"
+    },
+    {
+      "case_id": "LN-100004",
+      "customer_id": "CUST-10004",
+      "product": "Personal Loan",
+      "outstanding": 12450.0,
+      "emi_amount": 4150.0,
+      "overdue_amount": 4150.0,
+      "late_fee": 200.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-11-05",
+      "stage": "early"
+    },
+    {
+      "case_id": "LN-100005",
+      "customer_id": "CUST-10005",
+      "product": "Two-Wheeler Loan",
+      "outstanding": 19000.0,
+      "emi_amount": 9500.0,
+      "overdue_amount": 9500.0,
+      "late_fee": 350.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-11-05",
+      "stage": "early"
+    },
+    {
+      "case_id": "LN-100006",
+      "customer_id": "CUST-10006",
+      "product": "Personal Loan",
+      "outstanding": 11000.0,
+      "emi_amount": 5500.0,
+      "overdue_amount": 11000.0,
+      "late_fee": 500.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-10-05",
+      "stage": "late"
+    },
+    {
+      "case_id": "LN-100007",
+      "customer_id": "CUST-10007",
+      "product": "Personal Loan",
+      "outstanding": 14000.0,
+      "emi_amount": 7000.0,
+      "overdue_amount": 7000.0,
+      "late_fee": 250.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-11-05",
+      "stage": "early"
+    },
+    {
+      "case_id": "LN-100008",
+      "customer_id": "CUST-10008",
+      "product": "Personal Loan",
+      "outstanding": 18500.0,
+      "emi_amount": 6166.0,
+      "overdue_amount": 6166.0,
+      "late_fee": 300.0,
+      "due_date": "2026-12-05",
+      "last_payment_date": "2026-11-05",
+      "stage": "early"
+    }
+  ],
+  "call_history": []
+}

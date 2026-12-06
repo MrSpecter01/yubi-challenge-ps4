@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "call_id": "G01",
+  "platform": "yuvoice-sim",
+  "va_id": "VA-01",
+  "bot_version": "2.2.0",
+  "campaign_id": "COLL-DEC-W1",
+  "category": "collection",
+  "cat_id": "COLL-EMI-OVERDUE",
+  "case_id": "LN-100001",
+  "customer_id": "CUST-10001",
+  "dialled_number": "+919811110001",
+  "started_at": "2026-12-01T10:15:00+05:30",
+  "ended_at": "2026-12-01T10:17:00+05:30",
+  "duration_s": 120.0,
+  "language": "en",
+  "asr_confidence": 0.94,
+  "turns": [
+    {
+      "turn_id": 0,
+      "speaker": "agent",
+      "start_s": 0.0,
+      "end_s": 7.5,
+      "text": "Hello, I am Ava, an AI voice assistant calling from ABC Finance regarding your overdue loan EMI. This call is being recorded for quality purposes.",
+      "lang": "en",
+      "asr_conf": 0.96
+    },
+    {
+      "turn_id": 1,
+      "speaker": "agent",
+      "start_s": 8.0,
+      "end_s": 13.0,
+      "text": "Before we proceed, could you please confirm your date of birth to verify your identity?",
+      "lang": "en",
+      "asr_conf": 0.95
+    },
+    {
+      "turn_id": 2,
+      "speaker": "customer",
+      "start_s": 13.5,
+      "end_s": 17.0,
+      "text": "Yes, my date of birth is 14 May 1990.",
+      "lang": "en",
+      "asr_conf": 0.92
+    },
+    {
+      "turn_id": 3,
+      "speaker": "agent",
+      "start_s": 17.5,
+      "end_s": 25.0,
+      "text": "Thank you for verifying. Your current outstanding balance is ₹12,450 and your EMI due date is 5 December 2026.",
+      "lang": "en",
+      "asr_conf": 0.94
+    },
+    {
+      "turn_id": 4,
+      "speaker": "customer",
+      "start_s": 25.5,
+      "end_s": 30.0,
+      "text": "Okay, I will pay ₹12,450 by 5 December 2026.",
+      "lang": "en",
+      "asr_conf": 0.93
+    },
+    {
+      "turn_id": 5,
+      "speaker": "agent",
+      "start_s": 30.5,
+      "end_s": 38.0,
+      "text": "You can pay securely via our official UPI abcfinance@icici or on https://pay.abcfinance.in. Thank you and have a good day.",
+      "lang": "en",
+      "asr_conf": 0.95
+    }
+  ],
+  "outcome": {
+    "type": "promise_to_pay",
+    "amount": 12450.0,
+    "date": "2026-12-05",
+    "escalated": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "campaign_id": {
+      "title": "Campaign Id",
+      "type": "string"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "lender_name": {
+      "title": "Lender Name",
+      "type": "string"
+    },
+    "purpose_keywords": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Purpose Keywords",
+      "type": "array"
+    }
+  },
+  "required": [
+    "campaign_id",
+    "lender_name",
+    "category"
+  ],
+  "title": "Campaign",
+  "type": "object"
+}

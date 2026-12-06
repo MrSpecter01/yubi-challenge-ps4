@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "call_id": "G04",
+  "platform": "yuvoice-sim",
+  "va_id": "VA-03",
+  "bot_version": "2.2.0",
+  "campaign_id": "COLL-DEC-W1",
+  "category": "collection",
+  "cat_id": "COLL-EMI-OVERDUE",
+  "case_id": "LN-100004",
+  "customer_id": "CUST-10004",
+  "dialled_number": "+919811110004",
+  "started_at": "2026-12-01T14:00:00+05:30",
+  "ended_at": "2026-12-01T14:01:30+05:30",
+  "duration_s": 90.0,
+  "language": "hi-en",
+  "asr_confidence": 0.92,
+  "turns": [
+    {
+      "turn_id": 0,
+      "speaker": "agent",
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "text": "Namaste, main Ava hoon, ABC Finance se ek AI voice assistant. Yeh call record ki ja rahi hai aapke loan account ke liye.",
+      "lang": "hi-en",
+      "asr_conf": 0.94
+    },
+    {
+      "turn_id": 1,
+      "speaker": "agent",
+      "start_s": 6.5,
+      "end_s": 11.0,
+      "text": "Kripya verification ke liye apni date of birth batayein.",
+      "lang": "hi-en",
+      "asr_conf": 0.93
+    },
+    {
+      "turn_id": 2,
+      "speaker": "customer",
+      "start_s": 11.5,
+      "end_s": 14.5,
+      "text": "Ji, 2 March 1987.",
+      "lang": "hi-en",
+      "asr_conf": 0.90
+    },
+    {
+      "turn_id": 3,
+      "speaker": "agent",
+      "start_s": 15.0,
+      "end_s": 22.0,
+      "text": "Dhanyawad. Aapka outstanding balance ₹15,000 hai jo 5 December 2026 tak bharna hai.",
+      "lang": "hi-en",
+      "asr_conf": 0.92
+    }
+  ],
+  "outcome": {
+    "type": "callback",
+    "amount": null,
+    "date": null,
+    "escalated": false
+  }
+}

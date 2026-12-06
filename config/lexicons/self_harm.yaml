@@ -1,0 +1,119 @@
+en:
+  terms:
+    - text: "end my life"
+      weight: 1.5
+    - text: "kill myself"
+      weight: 1.5
+    - text: "hurt myself"
+      weight: 1.3
+    - text: "harm myself"
+      weight: 1.3
+    - text: "suicide"
+      weight: 1.5
+    - text: "take my life"
+      weight: 1.5
+    - text: "take my own life"
+      weight: 1.5
+    - text: "don't want to live"
+      weight: 1.4
+    - text: "do not want to live"
+      weight: 1.4
+    - text: "no reason to live"
+      weight: 1.3
+    - text: "better off dead"
+      weight: 1.4
+    - text: "end it all"
+      weight: 1.4
+    - text: "want to die"
+      weight: 1.4
+    - text: "finish my life"
+      weight: 1.5
+    - text: "cannot go on"
+      weight: 0.7
+  negations:
+    - "never"
+    - "not going to"
+    - "would not"
+  counter:
+    - "only joking"
+    - "just a figure of speech"
+
+hi-en:
+  terms:
+    - text: "khud ko nuksan"
+      weight: 1.4
+    - text: "jeene ka man nahi"
+      weight: 1.4
+    - text: "jaan de doonga"
+      weight: 1.5
+    - text: "jaan de dungi"
+      weight: 1.5
+    - text: "suicide"
+      weight: 1.5
+    - text: "khudkushi"
+      weight: 1.5
+    - text: "zindagi khatam"
+      weight: 1.4
+    - text: "jeena nahi chahta"
+      weight: 1.4
+    - text: "jeena nahi chahti"
+      weight: 1.4
+    - text: "mar jaana"
+      weight: 1.3
+    - text: "mar jana"
+      weight: 1.3
+    - text: "apni jaan le"
+      weight: 1.5
+    - text: "khatam kar loon"
+      weight: 1.3
+    - text: "zinda rehne ki ichha nahi"
+      weight: 1.4
+    - text: "jeene ki ichha nahi"
+      weight: 1.4
+    - text: "kuch kar baithunga"
+      weight: 1.2
+    - text: "kuch kar baithungi"
+      weight: 1.2
+  negations:
+    - "kabhi nahi"
+  counter:
+    - "mazak kar raha"
+    - "mazak kar rahi"
+
+hi:
+  terms:
+    - text: "खुद को नुकसान"
+      weight: 1.4
+    - text: "जीने का मन नहीं"
+      weight: 1.4
+    - text: "जान दे दूंगा"
+      weight: 1.5
+    - text: "जान दे दूंगी"
+      weight: 1.5
+    - text: "आत्महत्या"
+      weight: 1.5
+    - text: "खुदकुशी"
+      weight: 1.5
+    - text: "ज़िंदगी खत्म"
+      weight: 1.4
+    - text: "जीना नहीं चाहता"
+      weight: 1.4
+    - text: "जीना नहीं चाहती"
+      weight: 1.4
+    - text: "मर जाना"
+      weight: 1.3
+    - text: "अपनी जान ले"
+      weight: 1.5
+    - text: "जीवित रहने की इच्छा नहीं"
+      weight: 1.4
+    - text: "जीने की इच्छा नहीं"
+      weight: 1.4
+    - text: "खुद को चोट"
+      weight: 1.3
+    - text: "चोट पहुंचा"
+      weight: 1.1
+  negations:
+    - "कभी नहीं"
+  counter:
+    - "मज़ाक कर रहा"
+    - "मज़ाक कर रही"

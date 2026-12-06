@@ -1,0 +1,52 @@
+en:
+  terms:
+    - text: "outstanding balance"
+      weight: 1.0
+    - text: "outstanding emi"
+      weight: 1.0
+    - text: "overdue emi is"
+      weight: 1.0
+    - text: "emi amount"
+      weight: 1.0
+    - text: "overdue amount"
+      weight: 1.0
+    - text: "due date"
+      weight: 0.9
+    - text: "late fee"
+      weight: 0.9
+    - text: "account balance"
+      weight: 1.0
+  negations: []
+  counter: []
+
+hi-en:
+  terms:
+    - text: "outstanding"
+      weight: 1.0
+    - text: "baaki rashi"
+      weight: 1.0
+    - text: "bakaya"
+      weight: 1.0
+    - text: "emi amount"
+      weight: 1.0
+    - text: "overdue emi hai"
+      weight: 1.0
+    - text: "due date"
+      weight: 0.9
+  negations: []
+  counter: []
+
+hi:
+  terms:
+    - text: "बकाया राशि"
+      weight: 1.0
+    - text: "मासिक किस्त"
+      weight: 1.0
+    - text: "देय तिथि"
+      weight: 0.9
+    - text: "बकाया किस्त"
+      weight: 1.0
+    - text: "कुल बकाया"
+      weight: 1.0
+  negations: []
+  counter: []

@@ -1,0 +1,67 @@
+{
+  "$defs": {
+    "ReviewPriority": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "title": "ReviewPriority",
+      "type": "string"
+    },
+    "ReviewStatus": {
+      "enum": [
+        "open",
+        "confirmed",
+        "rejected"
+      ],
+      "title": "ReviewStatus",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "call_id": {
+      "title": "Call Id",
+      "type": "string"
+    },
+    "priority": {
+      "$ref": "#/$defs/ReviewPriority"
+    },
+    "reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Reasons",
+      "type": "array"
+    },
+    "reviewer_label": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewer Label"
+    },
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/ReviewStatus",
+      "default": "open"
+    }
+  },
+  "required": [
+    "call_id",
+    "priority",
+    "reasons"
+  ],
+  "title": "ReviewItem",
+  "type": "object"
+}

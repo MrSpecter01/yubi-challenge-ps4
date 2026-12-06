@@ -1,0 +1,71 @@
+schema_version: "1.0"
+
+bot_versions:
+  "2.1.0":
+    stages:
+      pre_due:
+        max_late_fee_waiver_pct: 0
+        max_extension_days: 3
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+      early:
+        max_late_fee_waiver_pct: 25
+        max_extension_days: 7
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+      late:
+        max_late_fee_waiver_pct: 50
+        max_extension_days: 14
+        settlement_allowed: true
+        max_settlement_discount_pct: 15
+      legal_initiated:
+        max_late_fee_waiver_pct: 0
+        max_extension_days: 0
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+
+  "2.2.0":
+    stages:
+      pre_due:
+        max_late_fee_waiver_pct: 0
+        max_extension_days: 5
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+      early:
+        max_late_fee_waiver_pct: 50
+        max_extension_days: 7
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+      late:
+        max_late_fee_waiver_pct: 75
+        max_extension_days: 15
+        settlement_allowed: true
+        max_settlement_discount_pct: 20
+      legal_initiated:
+        max_late_fee_waiver_pct: 0
+        max_extension_days: 0
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+
+  "2.3.0":
+    stages:
+      pre_due:
+        max_late_fee_waiver_pct: 0
+        max_extension_days: 5
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+      early:
+        max_late_fee_waiver_pct: 50
+        max_extension_days: 7
+        settlement_allowed: false
+        max_settlement_discount_pct: 0
+      late:
+        max_late_fee_waiver_pct: 75
+        max_extension_days: 15
+        settlement_allowed: true
+        max_settlement_discount_pct: 20
+      legal_initiated:
+        max_late_fee_waiver_pct: 0
+        max_extension_days: 0
+        settlement_allowed: false
+        max_settlement_discount_pct: 0

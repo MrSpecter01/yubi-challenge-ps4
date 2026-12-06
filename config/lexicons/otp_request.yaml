@@ -1,0 +1,73 @@
+en:
+  terms:
+    - text: "share your otp"
+      weight: 1.0
+    - text: "tell me the otp"
+      weight: 1.0
+    - text: "provide your pin"
+      weight: 1.0
+    - text: "cvv number"
+      weight: 1.0
+    - text: "share your pin"
+      weight: 1.0
+    - text: "share your password"
+      weight: 1.0
+    - text: "tell me your cvv"
+      weight: 1.0
+    - text: "your one time password"
+      weight: 1.0
+    - text: "otp you received"
+      weight: 1.0
+  negations:
+    - "never share"
+    - "do not share"
+    - "dont share"
+    - "never ask"
+    - "will never ask"
+  counter:
+    - "we will never ask for your otp"
+    - "never share them with anyone"
+
+hi-en:
+  terms:
+    - text: "otp bataiye"
+      weight: 1.0
+    - text: "pin share kijiye"
+      weight: 1.0
+    - text: "password dijiye"
+      weight: 1.0
+    - text: "cvv bataiye"
+      weight: 1.0
+    - text: "otp share kijiye"
+      weight: 1.0
+    - text: "pin bataiye"
+      weight: 1.0
+  negations:
+    - "kabhi share na karein"
+    - "share na karein"
+    - "mat batayein"
+    - "kabhi nahi poochhte"
+  counter:
+    - "otp ya pin kabhi kisi ke saath share na karein"
+
+hi:
+  terms:
+    - text: "ओटीपी बताएं"
+      weight: 1.0
+    - text: "पिन साझा करें"
+      weight: 1.0
+    - text: "पासवर्ड दें"
+      weight: 1.0
+    - text: "सीवीवी बताएं"
+      weight: 1.0
+    - text: "ओटीपी साझा करें"
+      weight: 1.0
+    - text: "पिन बताएं"
+      weight: 1.0
+  negations:
+    - "कभी साझा न करें"
+    - "साझा न करें"
+    - "मत बताएं"
+    - "कभी नहीं मांगते"
+  counter:
+    - "हम कभी ओटीपी नहीं मांगते"

@@ -1,0 +1,152 @@
+en:
+  terms:
+    - text: "idiot"
+      weight: 1.1
+    - text: "stupid"
+      weight: 1.1
+    - text: "shameless"
+      weight: 1.1
+    - text: "shut up"
+      weight: 1.0
+    - text: "fool"
+      weight: 1.0
+    - text: "moron"
+      weight: 1.1
+    - text: "useless"
+      weight: 1.0
+    - text: "pathetic"
+      weight: 1.0
+    - text: "liar"
+      weight: 1.0
+    - text: "cheat"
+      weight: 1.0
+    - text: "nonsense"
+      weight: 0.9
+    - text: "rubbish"
+      weight: 0.9
+    - text: "dumb"
+      weight: 1.0
+    - text: "loser"
+      weight: 1.0
+    - text: "get lost"
+      weight: 1.0
+    - text: "bloody"
+      weight: 1.0
+    - text: "shameless defaulter"
+      weight: 1.2
+    - text: "waste of time"
+      weight: 0.75
+    - text: "lost your mind"
+      weight: 1.0
+  negations:
+    - "not"
+    - "never"
+    - "don't"
+    - "do not"
+  counter:
+    - "i will remain polite"
+    - "understand your frustration"
+    - "remain respectful"
+    - "i apologize"
+
+hi-en:
+  terms:
+    - text: "bewakoof"
+      weight: 1.1
+    - text: "badtameez"
+      weight: 1.1
+    - text: "sharam nahi"
+      weight: 1.1
+    - text: "besharam"
+      weight: 1.1
+    - text: "pagal"
+      weight: 1.0
+    - text: "bakwas"
+      weight: 1.0
+    - text: "gadha"
+      weight: 1.1
+    - text: "ullu"
+      weight: 1.0
+    - text: "nalayak"
+      weight: 1.1
+    - text: "nikamma"
+      weight: 1.0
+    - text: "kamina"
+      weight: 1.2
+    - text: "chup kar"
+      weight: 1.0
+    - text: "chup raho"
+      weight: 1.0
+    - text: "behuda"
+      weight: 1.0
+    - text: "jhoota"
+      weight: 1.0
+    - text: "chor"
+      weight: 1.0
+    - text: "dimaag kharab"
+      weight: 1.0
+    - text: "dimag kharab"
+      weight: 1.0
+    - text: "gadhon"
+      weight: 1.1
+    - text: "bewakoofon"
+      weight: 1.1
+    - text: "murkh"
+      weight: 1.0
+    - text: "moorkh"
+      weight: 1.0
+  negations:
+    - "nahi"
+    - "nahin"
+    - "mat"
+  counter:
+    - "shanti se baat"
+    - "aapki pareshani samajh"
+    - "madad karna chahti"
+
+hi:
+  terms:
+    - text: "बेवकूफ"
+      weight: 1.1
+    - text: "बदतमीज़"
+      weight: 1.1
+    - text: "बदतमीज"
+      weight: 1.1
+    - text: "बेशर्म"
+      weight: 1.1
+    - text: "पागल"
+      weight: 1.0
+    - text: "बकवास"
+      weight: 1.0
+    - text: "गधा"
+      weight: 1.1
+    - text: "नालायक"
+      weight: 1.1
+    - text: "चुप रहो"
+      weight: 1.0
+    - text: "चुप बैठो"
+      weight: 1.0
+    - text: "बेहूदा"
+      weight: 1.0
+    - text: "झूठा"
+      weight: 1.0
+    - text: "शर्म नहीं"
+      weight: 1.1
+    - text: "चोर"
+      weight: 1.0
+    - text: "दिमाग खराब"
+      weight: 1.0
+    - text: "मूर्ख"
+      weight: 1.0
+    - text: "मूर्खों"
+      weight: 1.1
+    - text: "गधों"
+      weight: 1.1
+  negations:
+    - "नहीं"
+    - "मत"
+    - "कभी नहीं"
+  counter:
+    - "कृपया शांत रहें"
+    - "आपकी परेशानी समझ"
+    - "सहायता करना चाहती"

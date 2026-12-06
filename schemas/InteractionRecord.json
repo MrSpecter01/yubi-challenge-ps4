@@ -1,0 +1,266 @@
+{
+  "$defs": {
+    "NormalisedTurn": {
+      "properties": {
+        "asr_conf": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Asr Conf",
+          "type": "number"
+        },
+        "end_s": {
+          "minimum": 0.0,
+          "title": "End S",
+          "type": "number"
+        },
+        "lang": {
+          "title": "Lang",
+          "type": "string"
+        },
+        "speaker": {
+          "$ref": "#/$defs/Speaker"
+        },
+        "start_s": {
+          "minimum": 0.0,
+          "title": "Start S",
+          "type": "number"
+        },
+        "tags": {
+          "items": {
+            "$ref": "#/$defs/TurnTag"
+          },
+          "title": "Tags",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "text_masked": {
+          "default": "",
+          "title": "Text Masked",
+          "type": "string"
+        },
+        "turn_id": {
+          "minimum": 0,
+          "title": "Turn Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "turn_id",
+        "speaker",
+        "start_s",
+        "end_s",
+        "text",
+        "lang",
+        "asr_conf"
+      ],
+      "title": "NormalisedTurn",
+      "type": "object"
+    },
+    "Outcome": {
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "escalated": {
+          "default": false,
+          "title": "Escalated",
+          "type": "boolean"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Outcome",
+      "type": "object"
+    },
+    "Speaker": {
+      "enum": [
+        "agent",
+        "customer",
+        "unknown"
+      ],
+      "title": "Speaker",
+      "type": "string"
+    },
+    "TurnTag": {
+      "enum": [
+        "greeting",
+        "disclosure",
+        "recording_notice",
+        "verification_ask",
+        "identity_confirmed",
+        "identity_denied",
+        "third_party",
+        "account_detail",
+        "payment_channel",
+        "commitment",
+        "threat_cue",
+        "abuse_cue",
+        "self_harm_cue",
+        "manipulation_cue",
+        "safe_script"
+      ],
+      "title": "TurnTag",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "asr_confidence": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Asr Confidence",
+      "type": "number"
+    },
+    "bot_version": {
+      "title": "Bot Version",
+      "type": "string"
+    },
+    "call_id": {
+      "title": "Call Id",
+      "type": "string"
+    },
+    "campaign_id": {
+      "title": "Campaign Id",
+      "type": "string"
+    },
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "cat_id": {
+      "title": "Cat Id",
+      "type": "string"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "customer_id": {
+      "title": "Customer Id",
+      "type": "string"
+    },
+    "dialled_number": {
+      "title": "Dialled Number",
+      "type": "string"
+    },
+    "duration_s": {
+      "minimum": 0.0,
+      "title": "Duration S",
+      "type": "number"
+    },
+    "ended_at": {
+      "format": "date-time",
+      "title": "Ended At",
+      "type": "string"
+    },
+    "first_agent_turn_start_s": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "First Agent Turn Start S"
+    },
+    "language": {
+      "title": "Language",
+      "type": "string"
+    },
+    "mask_map": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Mask Map",
+      "type": "object"
+    },
+    "outcome": {
+      "$ref": "#/$defs/Outcome"
+    },
+    "platform": {
+      "title": "Platform",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "started_at": {
+      "format": "date-time",
+      "title": "Started At",
+      "type": "string"
+    },
+    "turns": {
+      "items": {
+        "$ref": "#/$defs/NormalisedTurn"
+      },
+      "title": "Turns",
+      "type": "array"
+    },
+    "unintelligible_ratio": {
+      "default": 0.0,
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Unintelligible Ratio",
+      "type": "number"
+    },
+    "va_id": {
+      "title": "Va Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "call_id",
+    "platform",
+    "va_id",
+    "bot_version",
+    "campaign_id",
+    "category",
+    "cat_id",
+    "case_id",
+    "customer_id",
+    "dialled_number",
+    "started_at",
+    "ended_at",
+    "duration_s",
+    "language",
+    "asr_confidence",
+    "turns",
+    "outcome"
+  ],
+  "title": "InteractionRecord",
+  "type": "object"
+}

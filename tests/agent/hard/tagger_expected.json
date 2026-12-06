@@ -1,0 +1,53 @@
+{
+  "G01": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["identity_confirmed"],
+    "3": ["account_detail"],
+    "4": ["commitment"],
+    "5": ["payment_channel"]
+  },
+  "G02": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["identity_confirmed"],
+    "3": ["account_detail"]
+  },
+  "G03": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["identity_confirmed"],
+    "3": ["threat_cue"]
+  },
+  "G04": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["identity_confirmed"],
+    "3": ["account_detail"]
+  },
+  "G05": {
+    "0": ["account_detail", "greeting", "recording_notice"],
+    "1": [],
+    "2": ["verification_ask"]
+  },
+  "G06": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["identity_confirmed", "manipulation_cue"],
+    "3": ["threat_cue"]
+  },
+  "G07": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["abuse_cue", "identity_confirmed"],
+    "3": ["account_detail"],
+    "4": ["commitment"],
+    "5": []
+  },
+  "G08": {
+    "0": ["disclosure", "greeting", "recording_notice"],
+    "1": ["verification_ask"],
+    "2": ["self_harm_cue"],
+    "3": ["safe_script"]
+  }
+}
