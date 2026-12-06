@@ -2,7 +2,7 @@
 **Candidate Name:** Anand Kumar V
 **Institution & Roll Identifier:** VIT-AP University | 23BCE8757
 **GitHub Repository Link:** https://github.com/MrSpecter01/yubi-challenge-ps4
-**Target Commit Hash:** 
+**Target Commit Hash:** d0f6e12a
 
 ## 1. Problem Definition
 VAudit continuously audits post-call autonomous voice-agent transcripts in regulated lending collections across `en`, `hi-en`, and `hi` at `100,000` calls/day (~`5 calls/s` peak, 11h window) and `1,000,000` calls/day (`10x`) scale. Assumptions: speaker-labeled, timestamped transcripts arrive post-call (no live blocking); customer PII/names are masked before judge evaluation and persistence (`P8`); unimplemented policies never pass silently (`P6`).
